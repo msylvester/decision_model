@@ -1,6 +1,33 @@
 # decision_model
 
-Architecture A · Gemma 3 4B IT · single-pass option scoring · LoRA
+Gemma 3 4B IT ranks 2–27 supplied answers in one forward pass. This experiment measures how LoRA changes accuracy and confidence calibration.
+
+**Status** — The local 4-bit MLX baseline is complete. Full fine-tuning and the NVIDIA benchmark are pending.
+
+## Quick start
+
+From the repository root, check the training data with Python 3.12. This requires no GPU or model download.
+
+```bash
+python training/train.py check
+```
+
+Expect 21,399 training rows and 600 validation rows. See the [GPU pilot](#vastai-single-gpu-pilot) for training instructions.
+
+## Baseline results
+
+| Evaluation | Cases | Accuracy |
+| --- | ---: | ---: |
+| Bitext held-out | 2,391 | 81.60% |
+| Banking | 500 | 82.00% |
+| Alternative questions | 500 | 58.20% |
+| News | 500 | 59.00% |
+| Question comprehension | 500 | 61.60% |
+| Shuffled options | 500 | 91.20% |
+
+Gemma selected the same answer across all five rotations in 82 of 100 groups. See the [full results](evals/summary.json).
+
+## How scoring works
 
 A request supplies the observation, question and options. Gemma reads them once. We select the next-token logits for A–Z and @, mask absent choices and normalize across supplied options. Cross-entropy uses the zero-based answer_index only as the target. The original output head stays frozen. Rank-8 adapters update query and value projections in the last eight transformer layers. No answer text is decoded. This version supports 2–27 choices. It has no dedicated ordinal head.
 
