@@ -1,0 +1,131 @@
+{
+  "zero": {
+    "overall": {
+      "n": 2500,
+      "correct": 1760,
+      "accuracy": 0.704,
+      "mean_confidence": 0.9893940347671509,
+      "ece": 0.28539403476715086
+    },
+    "by_group": {
+      "E01": {
+        "n": 500,
+        "correct": 410,
+        "accuracy": 0.82,
+        "mean_confidence": 0.9887986512780189,
+        "ece": 0.16879865127801896
+      },
+      "E02": {
+        "n": 500,
+        "correct": 291,
+        "accuracy": 0.582,
+        "mean_confidence": 0.994220554113388,
+        "ece": 0.41222055411338804
+      },
+      "E03": {
+        "n": 500,
+        "correct": 295,
+        "accuracy": 0.59,
+        "mean_confidence": 0.9837150144577026,
+        "ece": 0.39371501445770263
+      },
+      "E04": {
+        "n": 500,
+        "correct": 308,
+        "accuracy": 0.616,
+        "mean_confidence": 0.9831096201539039,
+        "ece": 0.36711053866147997
+      },
+      "E05": {
+        "n": 500,
+        "correct": 456,
+        "accuracy": 0.912,
+        "mean_confidence": 0.9971263338327407,
+        "ece": 0.08748556482791901
+      }
+    },
+    "inference_seconds": 422.04471388063394,
+    "E04": {
+      "groups": 125,
+      "all_correct": 9,
+      "both_product_questions_correct": 14
+    },
+    "E05": {
+      "groups": 100,
+      "all_correct": 81,
+      "same_answer": 82,
+      "mean_range_correct_probability": 0.18442329809591385
+    },
+    "new_questions": {
+      "Did the quantity received match the quantity ordered?": {
+        "n": 100,
+        "correct": 78,
+        "accuracy": 0.78,
+        "mean_confidence": 0.9913619190454483,
+        "ece": 0.2113619190454483
+      },
+      "Does the customer mention calling before today?": {
+        "n": 100,
+        "correct": 45,
+        "accuracy": 0.45,
+        "mean_confidence": 0.9846857410669326,
+        "ece": 0.5346857410669327
+      },
+      "How frustrated does the customer sound?": {
+        "n": 100,
+        "correct": 63,
+        "accuracy": 0.63,
+        "mean_confidence": 0.9996263265609742,
+        "ece": 0.3696263265609741
+      },
+      "Which contact method is requested last?": {
+        "n": 100,
+        "correct": 50,
+        "accuracy": 0.5,
+        "mean_confidence": 0.9995698934793472,
+        "ece": 0.4995698934793472
+      },
+      "Which deadline does the customer state?": {
+        "n": 100,
+        "correct": 55,
+        "accuracy": 0.55,
+        "mean_confidence": 0.995858890414238,
+        "ece": 0.445858890414238
+      }
+    }
+  },
+  "bitext": {
+    "overall": {
+      "n": 2391,
+      "correct": 1951,
+      "accuracy": 0.8159765788373066,
+      "mean_confidence": 0.989924384105759,
+      "ece": 0.17394780526845238
+    },
+    "by_group": {
+      "3": {
+        "n": 816,
+        "correct": 698,
+        "accuracy": 0.8553921568627451,
+        "mean_confidence": 0.9945479796505442,
+        "ece": 0.1391558227877991
+      },
+      "9": {
+        "n": 768,
+        "correct": 661,
+        "accuracy": 0.8606770833333334,
+        "mean_confidence": 0.9871928450108195,
+        "ece": 0.1265157616774862
+      },
+      "27": {
+        "n": 807,
+        "correct": 592,
+        "accuracy": 0.7335811648079306,
+        "mean_confidence": 0.9878487559277772,
+        "ece": 0.2542675911198466
+      }
+    },
+    "inference_seconds": 496.84970415965654,
+    "macro_f1": 0.8116816056571503
+  }
+}

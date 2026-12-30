@@ -1,0 +1,88 @@
+{
+  "3": {
+    "count": 5670,
+    "correct": 4865,
+    "accuracy": 0.85802,
+    "macro_f1": 0.85712,
+    "chance": 0.33333,
+    "top_label_ece": 0.1365
+  },
+  "9": {
+    "count": 5686,
+    "correct": 4619,
+    "accuracy": 0.81235,
+    "macro_f1": 0.80755,
+    "chance": 0.11111,
+    "top_label_ece": 0.17505
+  },
+  "27": {
+    "count": 5543,
+    "correct": 3926,
+    "accuracy": 0.70828,
+    "macro_f1": 0.69427,
+    "chance": 0.03704,
+    "top_label_ece": 0.27199
+  },
+  "all": {
+    "count": 16899,
+    "correct": 13410,
+    "accuracy": 0.79354,
+    "macro_f1": 0.78847,
+    "chance": 0.16137,
+    "top_label_ece": 0.19379
+  },
+  "complete": true,
+  "batch_inference_seconds": 3137.03,
+  "frequent_errors": [
+    {
+      "expected": "Contact customer service",
+      "predicted": "Speak to a human agent",
+      "count": 208
+    },
+    {
+      "expected": "Set up a shipping address",
+      "predicted": "Change a shipping address",
+      "count": 207
+    },
+    {
+      "expected": "Get a copy of an invoice",
+      "predicted": "Check an invoice",
+      "count": 194
+    },
+    {
+      "expected": "Switch accounts",
+      "predicted": "Edit an account",
+      "count": 168
+    },
+    {
+      "expected": "Leave a review",
+      "predicted": "Make a complaint",
+      "count": 164
+    },
+    {
+      "expected": "Check cancellation fees",
+      "predicted": "Check the refund policy",
+      "count": 133
+    },
+    {
+      "expected": "Check an invoice",
+      "predicted": "Get a copy of an invoice",
+      "count": 128
+    },
+    {
+      "expected": "Check the refund policy",
+      "predicted": "Request a refund",
+      "count": 110
+    },
+    {
+      "expected": "Track an existing refund",
+      "predicted": "Request a refund",
+      "count": 85
+    },
+    {
+      "expected": "Track an existing refund",
+      "predicted": "Check the refund policy",
+      "count": 81
+    }
+  ]
+}

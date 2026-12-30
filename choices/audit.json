@@ -1,0 +1,250 @@
+{
+  "train": {
+    "rows": 16899,
+    "menu_sizes": {
+      "27": 5543,
+      "9": 5686,
+      "3": 5670
+    },
+    "questions": {
+      "What is the customer asking for?": 2795,
+      "What is the main reason for this message?": 2686,
+      "What does the customer want to do?": 2876,
+      "Which option best describes this request?": 2819,
+      "Which choice captures the purpose of this message?": 2811,
+      "Which intent best matches the customer's words?": 2912
+    },
+    "answer_positions": {
+      "3": [
+        1892,
+        1953,
+        1825
+      ],
+      "9": [
+        604,
+        620,
+        613,
+        649,
+        645,
+        646,
+        630,
+        618,
+        661
+      ],
+      "27": [
+        222,
+        197,
+        206,
+        213,
+        175,
+        214,
+        208,
+        188,
+        186,
+        221,
+        214,
+        202,
+        211,
+        215,
+        215,
+        203,
+        209,
+        218,
+        184,
+        181,
+        204,
+        214,
+        201,
+        205,
+        235,
+        208,
+        194
+      ]
+    }
+  },
+  "validation": {
+    "rows": 2391,
+    "menu_sizes": {
+      "9": 777,
+      "27": 801,
+      "3": 813
+    },
+    "questions": {
+      "What is the main reason for this message?": 408,
+      "What is the customer asking for?": 404,
+      "Which option best describes this request?": 409,
+      "Which intent best matches the customer's words?": 410,
+      "What does the customer want to do?": 345,
+      "Which choice captures the purpose of this message?": 415
+    },
+    "answer_positions": {
+      "3": [
+        260,
+        279,
+        274
+      ],
+      "9": [
+        75,
+        89,
+        96,
+        97,
+        91,
+        74,
+        86,
+        86,
+        83
+      ],
+      "27": [
+        33,
+        28,
+        30,
+        39,
+        31,
+        34,
+        27,
+        41,
+        25,
+        24,
+        31,
+        23,
+        29,
+        35,
+        29,
+        26,
+        25,
+        24,
+        35,
+        41,
+        26,
+        26,
+        30,
+        28,
+        37,
+        18,
+        26
+      ]
+    }
+  },
+  "calibration": {
+    "rows": 2391,
+    "menu_sizes": {
+      "27": 773,
+      "9": 803,
+      "3": 815
+    },
+    "questions": {
+      "What does the customer want to do?": 402,
+      "Which intent best matches the customer's words?": 390,
+      "Which choice captures the purpose of this message?": 407,
+      "What is the main reason for this message?": 417,
+      "Which option best describes this request?": 372,
+      "What is the customer asking for?": 403
+    },
+    "answer_positions": {
+      "3": [
+        279,
+        271,
+        265
+      ],
+      "9": [
+        96,
+        76,
+        71,
+        106,
+        79,
+        90,
+        96,
+        100,
+        89
+      ],
+      "27": [
+        25,
+        33,
+        25,
+        27,
+        21,
+        25,
+        27,
+        24,
+        31,
+        28,
+        27,
+        31,
+        26,
+        31,
+        24,
+        39,
+        37,
+        39,
+        33,
+        26,
+        36,
+        27,
+        25,
+        22,
+        30,
+        32,
+        22
+      ]
+    }
+  },
+  "test": {
+    "rows": 2391,
+    "menu_sizes": {
+      "3": 816,
+      "9": 768,
+      "27": 807
+    },
+    "questions": {
+      "Which task does this person need help with?": 1221,
+      "Select the closest match for the customer's goal.": 1170
+    },
+    "answer_positions": {
+      "3": [
+        277,
+        269,
+        270
+      ],
+      "9": [
+        88,
+        76,
+        84,
+        93,
+        95,
+        71,
+        85,
+        80,
+        96
+      ],
+      "27": [
+        27,
+        24,
+        31,
+        30,
+        24,
+        46,
+        32,
+        28,
+        32,
+        29,
+        34,
+        26,
+        30,
+        30,
+        29,
+        30,
+        32,
+        33,
+        40,
+        29,
+        26,
+        19,
+        25,
+        27,
+        31,
+        35,
+        28
+      ]
+    }
+  }
+}

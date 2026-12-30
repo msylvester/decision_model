@@ -1,0 +1,21 @@
+{
+  "total": 21899,
+  "added": 5000,
+  "new_observations": 3450,
+  "normalized_overlap": 0,
+  "checksums": {
+    "alternative.jsonl": "0e563a0e6795bedb598eb0297df5a8f97b28103898b86bd16fe8213eeedd2787",
+    "train.jsonl": "93282c95a4e4a2f96a61d40a1c230f66e7bb891690f36be170b968e1c77c5eac",
+    "order.jsonl": "d73de8bd7fc63156aee9a03da3d63818c18d656a1de7f43bd342d5a3f4b07ef5",
+    "news.jsonl": "6934e58138f92a346da649f25366635651fcd735781196d90eb5aab64b7bf5ba",
+    "comprehension.jsonl": "75ef7f2ba400d39d294d38492563baf59cd8813b5ff68739541d613dd9a6c8cc",
+    "banking.jsonl": "e2ec12650daf8e53b0f80a4c2822156ff4d0d7c00a0699d190f114f65fb3621b",
+    "bank-train.parquet": "8dc89b87a188509c42cce5a086e8f7c1ff4a225bdd9ae3f23e6cdfa5806e363a",
+    "news-train.parquet": "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee"
+  },
+  "frozen": {
+    "zero": "ba4850221012afc0cdd32485b93f21334a5f1e81cebedb92ced58ca54c527997",
+    "bitext": "a4b2a9035016409a3163c02d57b666b06ecffca0c64600a44b968744883a7c64",
+    "prompt": "d8dac2a8f4f4772e8a498e6e4b4e1de9ae7ecb1bdcfbcbe0b61ccb0123c759d4"
+  }
+}
