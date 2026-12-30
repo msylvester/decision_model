@@ -2,6 +2,8 @@
 
 Gemma 3 4B IT ranks 2–27 supplied answers in one forward pass. This experiment measures how LoRA changes accuracy and confidence calibration.
 
+[V2 preparation and paired V0/V1 results](targeted/README.md) · 2,000 new candidate training examples and 500 separate evaluation examples. V2 training has not started.
+
 ## Where the fine-tuning happens
 
 1. [Training examples](mixed/README.md) supply questions, shuffled options and the correct index. [The prompt](training/prompt.py) formats inputs. It is identical before and after training.

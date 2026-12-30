@@ -1,0 +1,26 @@
+{
+  "train": {
+    "rows": 2000,
+    "counts": {
+      "invoice": 334,
+      "contact": 334,
+      "account": 334,
+      "refund": 334,
+      "address": 332,
+      "feedback": 332
+    },
+    "sha256": "ac5b8d7559eda31a6781c5b70bcbbcd138afa88df9cc562d39518d92e7a2ef30"
+  },
+  "test": {
+    "rows": 500,
+    "counts": {
+      "invoice": 84,
+      "contact": 84,
+      "account": 84,
+      "refund": 84,
+      "address": 82,
+      "feedback": 82
+    },
+    "sha256": "7d8c4eaf9826a17725eb82d6f5c2e698659b6a61fa6544af8dea271447c0492a"
+  }
+}
