@@ -2,7 +2,7 @@
 
 Gemma 3 4B IT ranks 2–27 supplied answers in one forward pass. This experiment measures how LoRA changes accuracy and confidence calibration.
 
-[V2 preparation and paired V0/V1 results](targeted/README.md) · 2,000 new candidate training examples and 500 separate evaluation examples. V2 training has not started.
+[V2 results and training commands](targeted/V2.md) · 87.29% on Bitext after three epochs. [Added data](targeted/README.md).
 
 ## Where the fine-tuning happens
 
@@ -15,7 +15,7 @@ Gemma 3 4B IT ranks 2–27 supplied answers in one forward pass. This experiment
 echo '{"observation":"My card was billed twice.","question":"Which issue fits?","options":["Lost card","Duplicate charge","Change PIN"]}' | python training/predict.py runs/fit/epoch-1
 ```
 
-## A100 results • one epoch
+## V1 A100 results • one epoch
 
 The same BF16 checkpoint, prompt and exams were used for both columns. Training took 383 seconds on one A100 80 GB. Adapter weights are stored separately from Git.
 

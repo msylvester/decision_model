@@ -59,13 +59,21 @@ def main():
     a.add_argument('--adapter',type=Path)
     a.add_argument('--batch',type=int,default=8)
     a.add_argument('--steps',type=int,default=40)
+    a.add_argument('--v2',action='store_true')
+    a.add_argument('--epochs',type=int)
     args=a.parse_args()
+    if args.epochs is not None:
+        if args.mode!='train' or args.epochs<1:a.error('positive --epochs for training only')
+        cfg['epochs']=args.epochs
     torch.manual_seed(cfg['seed'])
     if args.mode=='tiny':return tiny()
     if not args.out or args.batch<1 or args.steps<1:a.error('Supply a new --out path and positive batch/steps')
     if args.adapter and args.mode!='eval':a.error('--adapter is for eval only')
     assert torch.cuda.device_count()==1 and torch.cuda.is_bf16_supported(), 'Expose one BF16 CUDA GPU'
-    train,dev=split()
+    if args.v2:
+        from v2 import expanded
+        train,dev=expanded()
+    else:train,dev=split()
     lock=json.loads((root/'evals/freeze.json').read_text())
     assert sha(root/'training/prompt.py')==lock['prompt']
     out=args.out;out.mkdir(parents=True,exist_ok=False)
@@ -105,11 +113,13 @@ def main():
     def record(**d):
         print(d,flush=True)
         with (out/'metrics.jsonl').open('a') as f:f.write(json.dumps(d)+'\n')
-    record(model=MODEL,revision=REV,config=cfg,batch=args.batch,mode=args.mode,adapter=str(args.adapter),gpu=torch.cuda.get_device_name())
+    record(training_rows=len(train),model=MODEL,revision=REV,config=cfg,batch=args.batch,mode=args.mode,adapter=str(args.adapter),gpu=torch.cuda.get_device_name())
     if args.mode=='eval':
         for k,path in [('zero',root/'evals/zero.jsonl'),('bitext',root/'choices/test.jsonl')]:
             assert sha(path)==lock[k]
             record(dataset=k,accuracy=evaluate(read(path),out/(k+'-predictions.jsonl')))
+        if args.v2:
+            record(dataset='targeted',accuracy=evaluate(read(root/'targeted/test.jsonl'),out/'targeted-predictions.jsonl'))
         return
     opt=torch.optim.AdamW([p for p in net.parameters() if p.requires_grad],lr=cfg['lr'])
     rng=random.Random(cfg['seed']);pilot=args.mode=='pilot'
