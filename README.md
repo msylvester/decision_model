@@ -1,5 +1,7 @@
 # decision_model
 
+[Project handoff and proposed V3 experiment](HANDOFF.md) · [Transfer benchmark](transfer/README.md)
+
 Gemma 3 4B IT ranks 2–27 supplied answers in one forward pass. This experiment measures how LoRA changes accuracy and confidence calibration.
 
 [V2 results and training commands](targeted/V2.md) · 87.29% on Bitext after three epochs. [Added data](targeted/README.md).
