@@ -2,7 +2,31 @@
 
 Gemma 3 4B IT ranks 2–27 supplied answers in one forward pass. This experiment measures how LoRA changes accuracy and confidence calibration.
 
-**Status** — The local 4-bit MLX baseline is complete. Full fine-tuning and the NVIDIA benchmark are pending.
+## Where the fine-tuning happens
+
+1. [Training examples](mixed/README.md) supply questions, shuffled options and the correct index. [The prompt](training/prompt.py) formats inputs. It is identical before and after training.
+2. [Adapter setup](training/gpu.py#L13-L19) uses PEFT to wrap query and value projections in the last eight layers. Each wrapped layer computes the original projection plus a learned low-rank correction.
+3. [Scoring and loss](training/gpu.py#L21-L33) use one forward pass and update only the adapter. [Training loop](training/gpu.py#L122-L136) saves the learned matrices.
+4. [Inference](training/predict.py) loads a saved adapter on the frozen BF16 model. Run from the repo root with the CUDA environment and a local adapter folder.
+
+```bash
+echo '{"observation":"My card was billed twice.","question":"Which issue fits?","options":["Lost card","Duplicate charge","Change PIN"]}' | python training/predict.py runs/fit/epoch-1
+```
+
+## A100 results • one epoch
+
+The same BF16 checkpoint, prompt and exams were used for both columns. Training took 383 seconds on one A100 80 GB. Adapter weights are stored separately from Git.
+
+| Accuracy | Before | After |
+|---|---:|---:|
+| Bitext | 83.31% | 85.91% |
+| Banking | 83.40% | 85.00% |
+| Alternative questions | 74.20% | 77.60% |
+| News | 63.00% | 63.20% |
+| Comprehension | 64.60% | 66.40% |
+| Shuffled options | 95.60% | 96.80% |
+
+Order consistency rose from 89% to 94%. These tasks were represented in training. Results on new tasks remain unknown.
 
 ## Quick start
 
@@ -14,7 +38,7 @@ python training/train.py check
 
 Expect 21,399 training rows and 600 validation rows. See the [GPU pilot](#vastai-single-gpu-pilot) for training instructions.
 
-## Baseline results
+## Earlier Mac baseline (4-bit MLX)
 
 | Evaluation | Cases | Accuracy |
 | --- | ---: | ---: |
