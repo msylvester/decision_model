@@ -9,3 +9,6 @@ runs/
 *.pem
 *.key
 *.parquet
+
+/results/
+/v2/

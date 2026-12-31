@@ -1,0 +1,30 @@
+{
+  "train": {
+    "count": 33400,
+    "sha256": "ff0e8803a3f1f660d98a242a2ee6e4223e7241d318dc3da9e01edaa117971e70"
+  },
+  "dev": {
+    "count": 600,
+    "sha256": "a50d0e1b86734ecb0177221df083a2330e9b079d92108afadd685a481a82af18"
+  },
+  "reasoning": {
+    "count": 3000,
+    "sha256": "29399cf6ee2bdfe1f3927916e008d2851855147b6796917c75716ca6262a0eee"
+  },
+  "transfer": {
+    "count": 3000,
+    "sha256": "6d5345c3f7fe7774b720ddb8ea673724f610894f1becf9d1e6e64f02112fbc99"
+  },
+  "bitext": {
+    "count": 2391,
+    "sha256": "347603c98e27e52985db10ba865488b9d7811a301dbf2bcfe2f6823813058718"
+  },
+  "mixed": {
+    "count": 2500,
+    "sha256": "68c97743f05c96482f69797f46db54b7c8236349c78f206380be4802bb265603"
+  },
+  "targeted": {
+    "count": 500,
+    "sha256": "6fcb3b6521584c78a131807b14b510d03849639ef24df6cc7df6f09b2235b6ca"
+  }
+}
