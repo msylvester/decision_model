@@ -49,3 +49,14 @@ bash v3/job.sh
 ```
 
 The GPU job writes results/ with row-level probabilities, epoch checkpoints and a selected checkpoint name. Use a new output directory for each run.
+
+## Score new cases
+
+From the repository root, use the CUDA environment with the original backbone and selected directory. Scores are uncalibrated probabilities over the supplied options. Keep observations and questions in the same format as training.
+
+```bash
+echo '{"observation":"A claim requests $49.","question":"Approve amounts strictly below $49. Reject all others. Which action applies?","options":["Approve","Reject"]}' | PYTHONPATH=training python v3/predict.py "results/train/$(cat results/train/selected)"
+python v3/report.py results
+```
+
+The generated training set contains 10,001 Kev-derived records with 9,496 distinct observation/question pairs. Some contrast sets reuse the original case. The evidence subset includes 256 soft targets. These counts describe this project's regenerated sample.

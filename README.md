@@ -1,5 +1,7 @@
 # decision_model
 
+[Final V3 results](v3/RESULTS.md) · 98.58% Bitext, 52.70% original transfer, 51.17% separate synthetic rule exam.
+
 [V3 pointer head, training recipe and frozen exams](v3/README.md)
 
 [Project handoff and proposed V3 experiment](HANDOFF.md) · [Transfer benchmark](transfer/README.md)

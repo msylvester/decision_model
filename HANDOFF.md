@@ -1,3 +1,5 @@
+> Historical V2 handoff. See [V3 results](v3/RESULTS.md) for the completed experiment.
+
 # Decision model · end of V2
 
 V2 is the selected specialist. Training has stopped. V3 has not started. Both trained adapters are saved locally outside Git. Use the same BF16 checkpoint for comparisons.
