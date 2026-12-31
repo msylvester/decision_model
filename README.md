@@ -1,5 +1,7 @@
 # decision_model
 
+[V3 pointer head, training recipe and frozen exams](v3/README.md)
+
 [Project handoff and proposed V3 experiment](HANDOFF.md) · [Transfer benchmark](transfer/README.md)
 
 Gemma 3 4B IT ranks 2–27 supplied answers in one forward pass. This experiment measures how LoRA changes accuracy and confidence calibration.
